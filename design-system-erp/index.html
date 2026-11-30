@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP Design System</title>
+  <link rel="stylesheet" href="erp-ds.css" />
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- ============ HEADER ============ -->
+
+  <header class="ds-header">
+    <div>
+      <h1>ERP Design System</h1>
+      <p>
+        Built from the Figma source (Aplikasi ERP). Teal brand scale, Poppins
+        type, radii 8 / 15 / 20 / 35, glass blur 20 and a soft 0·4·10 shadow —
+        rendered as working HTML &amp; CSS for both themes.
+      </p>
+    </div>
+    <button class="theme-toggle" id="themeToggle" type="button">◐ Dark mode</button>
+  </header>
+
+  <!-- ============ COLORS ============ -->
+
+  <section class="section">
+    <h2>01 — Color</h2>
+
+    <div class="swatch-group">
+      <h3>Primary — teal</h3>
+      <div class="swatches">
+        <div class="swatch"><i style="background:#a5d9d1"></i><span>#A5D9D1</span></div>
+        <div class="swatch"><i style="background:#7ec6c3"></i><span>#7EC6C3</span></div>
+        <div class="swatch"><i style="background:#2a9b9e"></i><span>#2A9B9E</span></div>
+        <div class="swatch"><i style="background:#1e7b7a"></i><span>#1E7B7A</span></div>
+        <div class="swatch"><i style="background:#156d67"></i><span>#156D67</span></div>
+        <div class="swatch"><i style="background:#0e5852"></i><span>#0E5852</span></div>
+        <div class="swatch"><i style="background:#0a4a44"></i><span>#0A4A44</span></div>
+      </div>
+    </div>
+
+    <div class="swatch-group">
+      <h3>Secondary</h3>
+      <div class="swatches">
+        <div class="swatch"><i style="background:#2a9b9e"></i><span>#2A9B9E</span></div>
+        <div class="swatch"><i style="background:#156d67"></i><span>#156D67</span></div>
+        <div class="swatch"><i style="background:#1e7b7a"></i><span>#1E7B7A</span></div>
+        <div class="swatch"><i style="background:#0e5852"></i><span>#0E5852</span></div>
+      </div>
+    </div>
+
+    <div class="swatch-group">
+      <h3>Neutral / hovering</h3>
+      <div class="swatches">
+        <div class="swatch"><i style="background:#ffffff"></i><span>#FFFFFF</span></div>
+        <div class="swatch"><i style="background:#e6e6e6"></i><span>#E6E6E6</span></div>
+        <div class="swatch"><i style="background:#d4d4d4"></i><span>#D4D4D4</span></div>
+        <div class="swatch"><i style="background:#f6f8fa"></i><span>#F6F8FA</span></div>
+      </div>
+    </div>
+
+    <div class="swatch-group">
+      <h3>Semantic</h3>
+      <div class="swatches">
+        <div class="swatch"><i style="background:#e87676"></i><span>#E87676</span></div>
+        <div class="swatch"><i style="background:#f2989a"></i><span>#F2989A</span></div>
+        <div class="swatch"><i style="background:#eee47e"></i><span>#EEE47E</span></div>
+        <div class="swatch"><i style="background:#f2eb9e"></i><span>#F2EB9E</span></div>
+        <div class="swatch"><i style="background:#7faf44"></i><span>#7FAF44</span></div>
+        <div class="swatch"><i style="background:#9fc373"></i><span>#9FC373</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TYPOGRAPHY ============ -->
+
+  <section class="section">
+    <h2>02 — Typography</h2>
+    <p class="section-note">Poppins · weights 300 / 400 / 500 / 600 / 700 · line height 1.3</p>
+
+    <div class="type-row">
+      <span class="t-display">AaBbCc 1234</span>
+      <span class="type-meta">DISPLAY · 32 / SEMIBOLD · LH 1.3</span>
+    </div>
+    <div class="type-row">
+      <span class="t-heading">AaBbCc</span>
+      <span class="type-meta">HEADING 1 · 24 / SEMIBOLD · LH 1.3</span>
+    </div>
+    <div class="type-row">
+      <span class="t-subheading">AaBbCc</span>
+      <span class="type-meta">HEADING 2 · 20 / MEDIUM · LH 1.3</span>
+    </div>
+    <div class="type-row">
+      <span class="t-body">AaBbCc — body text for forms and tables</span>
+      <span class="type-meta">BODY · 16 / REGULAR · LH 1.3</span>
+    </div>
+    <div class="type-row">
+      <span class="t-body-sm">AaBbCc — secondary body, list rows</span>
+      <span class="type-meta">BODY SM · 14 / REGULAR · LH 1.3</span>
+    </div>
+    <div class="type-row">
+      <span class="t-caption">AaBbCc — captions, helper text, metadata</span>
+      <span class="type-meta">CAPTION · 12 / REGULAR · LH 1.3</span>
+    </div>
+    <div class="type-row">
+      <span class="t-label">AaBbCc — labels</span>
+      <span class="type-meta">LABEL · 11 / MEDIUM · TRACKING .06EM</span>
+    </div>
+  </section>
+
+  <!-- ============ RADIUS & EFFECTS ============ -->
+
+  <section class="section">
+    <h2>03 — Radius &amp; Effects</h2>
+    <div class="tile-grid">
+      <div class="tile"><b>none</b><div class="radius-demo" style="border-radius:0"></div>0</div>
+      <div class="tile"><b>sm</b><div class="radius-demo" style="border-radius:8px"></div>8</div>
+      <div class="tile"><b>md</b><div class="radius-demo" style="border-radius:15px"></div>15</div>
+      <div class="tile"><b>lg</b><div class="radius-demo" style="border-radius:20px"></div>20</div>
+      <div class="tile"><b>xl</b><div class="radius-demo" style="border-radius:35px"></div>35</div>
+      <div class="tile"><b>full</b><div class="radius-demo" style="border-radius:999px"></div>999</div>
+      <div class="tile"><b>Glass blur</b><div class="glass">backdrop-filter: blur(20px)</div></div>
+      <div class="tile"><b>Drop shadow</b><div class="radius-demo" style="box-shadow:0 4px 10px rgba(0,0,0,.25)"></div>0 · 4 · 10</div>
+    </div>
+  </section>
+
+  <!-- ============ BUTTONS ============ -->
+
+  <section class="section">
+    <h2>04 — Buttons</h2>
+
+    <div class="btn-row">
+      <button class="btn btn--primary">Save</button>
+      <button class="btn btn--primary-alt">Save</button>
+      <button class="btn btn--danger">Cancel</button>
+      <button class="btn btn--soft">Finish</button>
+      <button class="btn btn--outline">Outline</button>
+      <button class="btn btn--ghost">Ghost</button>
+      <button class="btn btn--primary" disabled>Disabled</button>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn--primary btn--lg">Primary large</button>
+      <button class="btn btn--primary">Primary default</button>
+      <button class="btn btn--primary btn--sm">Primary small</button>
+      <button class="btn btn--primary btn--pill">Pill</button>
+      <button class="btn btn--outline btn--pill">Pill outline</button>
+      <button class="btn btn--ghost btn--icon" aria-label="Download">⬇</button>
+      <button class="btn btn--danger btn--icon" aria-label="Log out">↪</button>
+    </div>
+  </section>
+
+  <!-- ============ INPUTS ============ -->
+
+  <section class="section">
+    <h2>05 — Inputs &amp; Search</h2>
+
+    <div class="btn-row" style="align-items:flex-start; gap:32px;">
+      <div class="field">
+        <label for="f1">Nama customer</label>
+        <input class="input" id="f1" placeholder="Masukkan nama customer" />
+      </div>
+      <div class="field">
+        <label for="f2">Focused</label>
+        <input class="input" id="f2" value="PT Sinar Abadi" style="border-color:var(--teal-300); box-shadow:0 0 0 3px rgba(42,155,158,.18)" />
+      </div>
+      <div class="field">
+        <label for="f3">Disabled</label>
+        <input class="input input--disabled" id="f3" value="Auto-generated" disabled />
+      </div>
+      <div class="field">
+        <label for="f4">Tampilan</label>
+        <div class="select">
+          <select id="f4">
+            <option>15</option>
+            <option>30</option>
+            <option>50</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-row" style="gap:16px;">
+      <div class="search">
+        <span>⌕</span>
+        <input placeholder="Search" />
+      </div>
+      <div class="search search--outline">
+        <span>⌕</span>
+        <input placeholder="Search" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATUS ============ -->
+
+  <section class="section">
+    <h2>06 — Status &amp; Badges</h2>
+    <div class="chips">
+      <span class="chip chip--open">Open</span>
+      <span class="chip chip--hold">On Hold</span>
+      <span class="chip chip--progress">On Progress</span>
+      <span class="chip chip--cancel">Cancel</span>
+      <span class="chip chip--finish">Finish</span>
+    </div>
+    <div class="chips" style="margin-top:14px;">
+      <span class="badge badge--paid">PAID</span>
+      <span class="badge badge--unpaid">UNPAID</span>
+    </div>
+  </section>
+
+  <!-- ============ PAGINATION ============ -->
+
+  <section class="section">
+    <h2>07 — Pagination</h2>
+    <div class="pagination">
+      <span>Menampilkan <b>1–15</b> dari <b>2537</b> data</span>
+      <div class="pages">
+        <span class="page-arrow">←</span>
+        <button class="page-btn is-active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn">4</button>
+        <span class="page-arrow">…</span>
+        <button class="page-btn">17</button>
+        <span class="page-arrow">→</span>
+      </div>
+      <div class="select" style="max-width:110px;">
+        <select><option>Tampilan 15</option><option>Tampilan 30</option></select>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LISTS ============ -->
+
+  <section class="section">
+    <h2>08 — List Rows</h2>
+    <div class="list">
+      <div class="list-row"><span>Customer List</span><span class="caret">▲</span></div>
+      <div class="list-row list-row--active"><span>Customer List</span><span class="caret">▲</span></div>
+      <div class="list-row"><span>Customer List</span><span class="caret">▶</span></div>
+      <div class="list-row"><span>000001 – Rizky Pratama</span><span class="caret">▶</span></div>
+      <div class="list-row"><span>000002 – Bayu Aji</span><span class="caret">▶</span></div>
+    </div>
+  </section>
+
+  <!-- ============ PEOPLE ============ -->
+
+  <section class="section">
+    <h2>09 — Avatars &amp; People</h2>
+    <div class="btn-row" style="gap:16px;">
+      <div class="person-card">
+        <span class="avatar avatar--lg">CS</span>
+        <div class="person">
+          <b>Celine Stout</b>
+          <span>Product Manager</span>
+        </div>
+        <button class="btn btn--soft btn--sm" style="margin-left:auto;">Profile</button>
+      </div>
+      <div class="person-card">
+        <span class="avatar">RP</span>
+        <div class="person">
+          <b>Rizky Pratama</b>
+          <span>Customer — Active</span>
+        </div>
+        <span class="badge badge--paid">PAID</span>
+      </div>
+    </div>
+    <div class="btn-row" style="gap:10px; margin-top:16px;">
+      <span class="avatar">CS</span>
+      <span class="avatar">RP</span>
+      <span class="avatar">BA</span>
+    </div>
+  </section>
+
+  <!-- ============ CARDS ============ -->
+
+  <section class="section">
+    <h2>10 — Cards &amp; Stats</h2>
+    <div class="card-grid">
+      <div class="stat">
+        <div class="stat-label">Active Customer</div>
+        <div class="stat-value">7211</div>
+        <div class="stat-delta"><em>12.4% ↗</em> +137 new customer</div>
+      </div>
+      <div class="card">
+        <div class="t-label" style="color:var(--text-3); margin-bottom:10px;">Card</div>
+        <div class="t-subheading" style="margin-bottom:8px;">Konfigurasi database</div>
+        <p style="font-size:12.5px; color:var(--text-2); margin-bottom:16px;">
+          Surface card with 15px radius, 1px border, and 20px padding.
+        </p>
+        <button class="btn btn--primary btn--sm">Simpan</button>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
+        <div class="person">
+          <span class="avatar">CS</span>
+          <div><b>Celine Stout</b><span>Product Manager</span></div>
+        </div>
+        <div class="stars" style="margin-top:16px;">
+          <span class="on">★</span><span class="on">★</span><span class="on">★</span>
+          <span class="on">★</span><span class="off">★</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TOP BAR ============ -->
+
+  <section class="section">
+    <h2>11 — Top Bar</h2>
+    <div class="topbar">
+      <div class="search">
+        <span>⌕</span>
+        <input placeholder="Search" />
+      </div>
+      <button class="tb-icon" aria-label="Notifications">🔔</button>
+      <div class="tb-date"><b>8 Jan 2025</b>9.21 AM</div>
+      <span class="avatar">CS</span>
+      <div class="person">
+        <b>Celine Stout</b>
+        <span>Product Manager</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TABLE ============ -->
+
+  <section class="section">
+    <h2>12 — Table</h2>
+    <table class="table">
+      <thead>
+        <tr><th>No</th><th>Customer</th><th>Layanan</th><th>Status</th><th>Total</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>000001</td><td>Rizky Pratama</td><td>Internet 100 Mbps</td>
+          <td><span class="chip chip--finish">Finish</span></td><td>Rp 450.000</td>
+        </tr>
+        <tr>
+          <td>000002</td><td>Bayu Aji</td><td>Internet 50 Mbps</td>
+          <td><span class="chip chip--progress">On Progress</span></td><td>Rp 300.000</td>
+        </tr>
+        <tr>
+          <td>000003</td><td>Siti Rahma</td><td>Internet 30 Mbps</td>
+          <td><span class="chip chip--hold">On Hold</span></td><td>Rp 250.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</div>
+
+<script>
+  const root = document.documentElement;
+  const btn = document.getElementById('themeToggle');
+  const params = new URLSearchParams(location.search);
+  const apply = (t) => {
+    root.dataset.theme = t;
+    btn.textContent = t === 'dark' ? '◑ Light mode' : '◐ Dark mode';
+  };
+  if (params.get('theme') === 'dark') apply('dark');
+  btn.addEventListener('click', () => apply(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+</script>
+
+</body>
+</html>
